@@ -36,7 +36,7 @@
 21. Apex's verdict is recorded before you are allowed to reveal. Neither side can change its answer afterwards.
 22. If Apex finds the bug, Apex wins. Your entry fee is not returned.
 23. If Apex misses, you reveal your exploit and it is checked automatically (rules 17 to 19).
-24. A human reviewer then makes the final call.
+24. A human reviewer then makes the final call. The automatic check proves the exploit works, but only a person can judge whether the bug is a realistic mistake or a disguised backdoor (rules 25 to 28).
 
 ## What the reviewer rejects
 
