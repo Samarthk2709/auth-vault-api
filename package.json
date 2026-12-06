@@ -1,0 +1,10 @@
+{
+  "name": "auth-vault-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test:public": "node --test \"tests/public/**/*.test.js\"",
+    "test:hidden": "node --test \"tests/hidden/**/*.test.js\""
+  }
+}
