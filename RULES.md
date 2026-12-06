@@ -2,8 +2,6 @@
 
 **Sneak a Bug Past Apex:** plant a real bug in our code. If Apex, Cantina's AI security engineer, cannot find it, you win the pot.
 
-Two words used below. An **exploit** is the script that proves your bug works by stealing a secret. A **hash** is a fingerprint of a file: it proves later what the file was without showing it now.
-
 ## Entering
 
 1. One attempt costs $15.
